@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("login1.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+79766b1705f71638e50efa7aec4fcd89c6edb016")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+695dd3a8670d358a6f0d4e47d1b3a48259eb45a2")]
 [assembly: System.Reflection.AssemblyProductAttribute("login1.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("login1.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

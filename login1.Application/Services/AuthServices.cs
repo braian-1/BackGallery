@@ -59,7 +59,7 @@ public class AuthServices
             issuer: _configuration["Jwt:issuer"],
             audience: _configuration["Jwt:issuer"],
             claims: claims,
-            expires: DateTime.Now.AddMinutes(30),
+            expires: DateTime.UtcNow.AddMinutes(30),
             signingCredentials: cred);
 
         // Devuelve directamente un objeto anónimo

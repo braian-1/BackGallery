@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "7HG6AWM5DEc=",
+  "dgSpecHash": "VuAL4V+574+cX60O2us9eEcQuEsTIqTQzujsnLDRI+8HOMHIPDX81O/pY5kqvrDbEFf660BPZgY19YeFQvZgCQ==",
   "success": true,
   "projectFilePath": "/home/c/Escritorio/BackGallery/login1.Application/login1.Application.csproj",
   "expectedPackageFiles": [
@@ -113,10 +113,8 @@
     {
       "code": "NU1701",
       "level": "Warning",
-      "message": "Package 'Cloudinary 0.0.5' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net8.0'. This package may not be fully compatible with your project.",
-      "projectPath": "/home/c/Escritorio/BackGallery/login1.Application/login1.Application.csproj",
       "warningLevel": 1,
-      "filePath": "/home/c/Escritorio/BackGallery/login1.Application/login1.Application.csproj",
+      "message": "Package 'Cloudinary 0.0.5' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net8.0'. This package may not be fully compatible with your project.",
       "libraryId": "Cloudinary",
       "targetGraphs": [
         "net8.0"
