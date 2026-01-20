@@ -1,0 +1,17 @@
+/home/c/Documentos/login1.Infrastructure/bin/Debug/net8.0/login1.Infrastructure.deps.json
+/home/c/Documentos/login1.Infrastructure/bin/Debug/net8.0/login1.Infrastructure.runtimeconfig.json
+/home/c/Documentos/login1.Infrastructure/bin/Debug/net8.0/login1.Infrastructure.dll
+/home/c/Documentos/login1.Infrastructure/bin/Debug/net8.0/login1.Infrastructure.pdb
+/home/c/Documentos/login1.Infrastructure/bin/Debug/net8.0/login1.Domain.dll
+/home/c/Documentos/login1.Infrastructure/bin/Debug/net8.0/login1.Domain.pdb
+/home/c/Documentos/login1.Infrastructure/obj/Debug/net8.0/login1.Infrastructure.csproj.AssemblyReference.cache
+/home/c/Documentos/login1.Infrastructure/obj/Debug/net8.0/login1.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/c/Documentos/login1.Infrastructure/obj/Debug/net8.0/login1.Infrastructure.AssemblyInfoInputs.cache
+/home/c/Documentos/login1.Infrastructure/obj/Debug/net8.0/login1.Infrastructure.AssemblyInfo.cs
+/home/c/Documentos/login1.Infrastructure/obj/Debug/net8.0/login1.Infrastructure.csproj.CoreCompileInputs.cache
+/home/c/Documentos/login1.Infrastructure/obj/Debug/net8.0/login1.Infrastructure.csproj.CopyComplete
+/home/c/Documentos/login1.Infrastructure/obj/Debug/net8.0/login1.Infrastructure.dll
+/home/c/Documentos/login1.Infrastructure/obj/Debug/net8.0/refint/login1.Infrastructure.dll
+/home/c/Documentos/login1.Infrastructure/obj/Debug/net8.0/login1.Infrastructure.pdb
+/home/c/Documentos/login1.Infrastructure/obj/Debug/net8.0/login1.Infrastructure.genruntimeconfig.cache
+/home/c/Documentos/login1.Infrastructure/obj/Debug/net8.0/ref/login1.Infrastructure.dll

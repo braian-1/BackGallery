@@ -1,0 +1,14 @@
+/home/c/Documentos/login1.Domain/bin/Debug/net8.0/login1.Domain.deps.json
+/home/c/Documentos/login1.Domain/bin/Debug/net8.0/login1.Domain.runtimeconfig.json
+/home/c/Documentos/login1.Domain/bin/Debug/net8.0/login1.Domain.dll
+/home/c/Documentos/login1.Domain/bin/Debug/net8.0/login1.Domain.pdb
+/home/c/Documentos/login1.Domain/obj/Debug/net8.0/login1.Domain.csproj.AssemblyReference.cache
+/home/c/Documentos/login1.Domain/obj/Debug/net8.0/login1.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/c/Documentos/login1.Domain/obj/Debug/net8.0/login1.Domain.AssemblyInfoInputs.cache
+/home/c/Documentos/login1.Domain/obj/Debug/net8.0/login1.Domain.AssemblyInfo.cs
+/home/c/Documentos/login1.Domain/obj/Debug/net8.0/login1.Domain.csproj.CoreCompileInputs.cache
+/home/c/Documentos/login1.Domain/obj/Debug/net8.0/login1.Domain.dll
+/home/c/Documentos/login1.Domain/obj/Debug/net8.0/refint/login1.Domain.dll
+/home/c/Documentos/login1.Domain/obj/Debug/net8.0/login1.Domain.pdb
+/home/c/Documentos/login1.Domain/obj/Debug/net8.0/login1.Domain.genruntimeconfig.cache
+/home/c/Documentos/login1.Domain/obj/Debug/net8.0/ref/login1.Domain.dll
